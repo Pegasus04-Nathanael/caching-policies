@@ -1,0 +1,111 @@
+# ============================================
+# Fichiers Python à ignorer
+# ============================================
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================
+# Environnements virtuels Python
+# ============================================
+venv/
+env/
+ENV/
+.venv
+
+# ============================================
+# Fichiers système
+# ============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ============================================
+# Fichiers IDE
+# ============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Fichiers de configuration sensibles
+# ============================================
+.env
+.env.local
+config.local.php
+secrets.yml
+*.key
+*.pem
+
+# ============================================
+# Dépendances
+# ============================================
+node_modules/
+vendor/
+bower_components/
+
+# ============================================
+# Fichiers de logs
+# ============================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Gros fichiers médias (ajuste selon tes besoins)
+# ============================================
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.iso
+
+# Mais garde les petites images
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.svg
+
+# ============================================
+# Fichiers de base de données
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================================
+# Fichiers temporaires
+# ============================================
+*.tmp
+*.temp
+*.cache
+
+# ============================================
+# Fichiers d'automatisation de push
+# ============================================
+auto_push.sh
